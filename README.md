@@ -30,5 +30,5 @@ python -m src.benchmark_rubric
 ```
 
 ## Legal & Compliance Notice (Taiwan)
-- **Originality & Copyright**: All code is original and released under the [MIT License](LICENSE), compliant with the Taiwan Copyright Act (著作權法).
-- **Privacy**: No personal data (PII) or proprietary company data is included, compliant with the Taiwan Personal Data Protection Act (個人資料保護法).
+- **Originality & Copyright**: All code is original and released under the [MIT License](LICENSE), compliant with the Taiwan Copyright Act.
+- **Privacy**: No personal data (PII) or proprietary company data is included, compliant with the Taiwan Personal Data Protection Act.
